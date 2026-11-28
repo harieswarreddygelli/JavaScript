@@ -1,0 +1,1 @@
+console.log("Hello World!"); // Used for printing output to the console
