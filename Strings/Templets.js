@@ -21,3 +21,32 @@ lines.`;
 console.log(text3); // Output: This is a string
                     //         that spans multiple
                     //         lines.
+
+// String Interpolation
+// Template Strings allow embedded expressions, which can be used for string interpolation:
+
+// Example
+let name = "John";
+let age = 30;
+let text4 = `My name is ${name} and I am ${age} years old.`;
+console.log(text4); // Output: My name is John and I am 30 years old.   
+
+// Expression Evaluation
+// Template Strings can evaluate expressions inside the placeholders:
+
+// Example
+let a = 5;
+let b = 10;
+let text5 = `The sum of ${a} and ${b} is ${a + b}.`;
+console.log(text5); // Output: The sum of 5 and 10 is 15.
+
+//HTML Templates
+// Template Strings can be used to create HTML templates:
+
+// Example
+let name2 = "Alice";
+let htmlTemplate = `<div><h1>Hello, ${name2}!</h1>
+<p>Welcome to our website.</p>
+</div>`;
+
+console.log(htmlTemplate);
